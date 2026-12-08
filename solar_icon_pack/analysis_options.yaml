@@ -1,0 +1,9 @@
+
+analyzer:
+  exclude:
+    - pubspec*
+    - build/**
+
+linter:
+  rules:
+    one_member_abstracts: false

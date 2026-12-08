@@ -1,0 +1,43 @@
+name: solar_icon_pack
+description: Flutter package that provides Solar icons which is 7,500+ icons in 6 different styles.
+
+icon: assets/logo.png
+homepage: https://softyes.com.br
+repository: https://github.com/softyesti/solar_icon_pack
+issue_tracker: https://github.com/softyesti/solar_icon_pack/issues
+
+version: 0.3.0
+
+platforms:
+  web:
+  ios:
+  linux:
+  macos:
+  android:
+  windows:
+
+environment:
+  flutter: ">=3.24.0"
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  very_good_analysis: ^10.3.0
+  icon_pack_generator: ^0.2.1
+
+flutter:
+  fonts:
+    # Must match IconData fontFamily in lib/src (patched from upstream Solar*Icons).
+    - family: solar_bold_icons
+      fonts:
+        - asset: assets/fonts/solar_bold_icons.ttf
+    - family: solar_linear_icons
+      fonts:
+        - asset: assets/fonts/solar_linear_icons.ttf
